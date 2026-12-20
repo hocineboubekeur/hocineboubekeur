@@ -35,4 +35,5 @@ Focused on **ODEs/PDEs, numerical analysis, continuous & metaheuristic optimizat
 
 ### Contact
 
-- **Email:** `Hocine.Boubekeur@nhsm.edu.dz`
+- **Email:** [Hocineboubekeurr@gmail.com](mailto:Hocineboubekeurr@gmail.com)
+- **LinkedIn:** [linkedin.com/in/hocine-boubekeur-323804457](https://www.linkedin.com/in/hocine-boubekeur-323804457/)
